@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rui's List</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/flatpickr/dist/themes/material_pink.css">
+
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div id="loadingScreen">
+        <div class="loading-content">
+            <img src="rurusprite.png" alt="Rui">
+            <h1>Rui's List</h1>
+            <p>Preparing your cozy workspace...</p>
+            <div class="loading-bar">
+                <div class="loading-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="logo-area">
+                <h1>Rui's List</h1>
+                <p>sleepy but disciplined</p>
+            </div>
+
+            <!-- BUTTON -->
+            <div class="menu-buttons">
+
+                <button id="addTaskBtn">
+                    Add Task
+                </button>
+            </div>
+
+            <!-- CLOCK -->
+            <div class="clock-widget">
+                <h2 id="clock">
+                    00:00
+                </h2>
+
+                <p id="date">
+                    Monday, Jan 1
+                </p>
+            </div>
+
+            <!-- PROGRESS -->
+            <div class="progress-widget">
+                <h3>Daily Progress</h3>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+
+                <p id="progressText">
+                    0% Completed
+                </p>
+            </div>
+
+            <!-- MUSIC PLAYER -->
+            <div class="music-player">
+                <h3>Lo-fi Player</h3>
+                <div class="music-controls">
+                    <button id="prevBtn">
+                        ◀
+                    </button>
+
+                    <button id="playBtn">
+                        ▶
+                    </button>
+
+                    <button id="nextBtn">
+                        ▶▶
+                    </button>
+                </div>
+
+                <p class="song-title">
+                    No music selected
+                </p>
+                <audio id="audioPlayer"></audio>
+            </div>
+        </aside>
+
+        <!-- MAIN WINDOW -->
+        <main class="main-window">
+            <!-- QUOTE -->
+            <section class="quote-section">
+                <p id="quoteText">
+                    “Small progress is still progress.”
+                </p>
+            </section>
+
+            <!-- TASK SECTION -->
+            <section class="task-section">
+                <h2>Current Tasks</h2>
+                <div id="taskContainer">
+                    <!-- TASKS FROM JS -->
+                </div>
+            </section>
+
+            <!-- DONE SECTION -->
+            <section class="done-section">
+                <h2>Finished Tasks</h2>
+                <div id="doneContainer">
+                    <!-- DONE TASKS -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- MODAL -->
+    <div id="taskModal" class="hidden">
+        <div class="modal-content">
+            <h2>Add New Task</h2>
+            <input type="text"
+            id="taskTitle"
+            placeholder="Task Title">
+
+            <textarea id="taskDesc"
+            placeholder="Task Description"></textarea>
+
+            <input type="date"
+            id="taskDeadline">
+
+            <div class="modal-buttons">
+                <button id="saveTaskBtn">
+                    Save
+                </button>
+
+                <button id="cancelTaskBtn">
+                    Cancel
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- POPUP -->
+    <div id="customPopup" class="hidden">
+        <p id="popupText">
+            Task Added Successfully
+        </p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
